@@ -112,7 +112,7 @@ python data-augmentation/aug.py
 
 ---
 
-## File Structure (Important Only)
+## File Structure
 
 ```
 DATASET_CREATION/
@@ -130,3 +130,8 @@ DATASET_CREATION/
 ```
 
 ---
+
+## Final Non-Augmented Dataset
+
+The final cleaned and filtered (non-augmented) dataset used in this project is publicly available on Hugging Face:
+**[Click here to access the dataset on Hugging Face](https://huggingface.co/datasets/Vaibhav7625/crypto_qna_dataset)**
