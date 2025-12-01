@@ -1,0 +1,10 @@
+
+openai
+datasets
+rich
+python-dotenv
+torch
+transformers
+jsonlines
+google-genai
+jsonlines
